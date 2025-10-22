@@ -1,0 +1,14 @@
+pytest
+pytest-cov
+pylint
+sphinx
+sphinx_rtd_theme
+ipython
+docutils==0.16
+setuptools
+wheel
+numpy>=1.18.0
+scipy>=1.4.0
+tensornetwork==0.4.3
+matplotlib>=3.0.0
+tox
