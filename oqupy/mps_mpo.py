@@ -44,6 +44,16 @@ class Gate:
     tensors: List[ndarray]
         The MPO tensors of the gate.
     """
+
+    @property
+    def tensors(self) -> List[ndarray]:
+        """The tensors of the MPO gate. """
+        return self._tensors
+
+    @property
+    def span(self) -> int:
+        """The span of sites onto which the gate acts. """
+        return self._span
     def __init__(
             self,
             sites: List[int],
@@ -79,19 +89,9 @@ class Gate:
         return self._length
 
     @property
-    def span(self) -> int:
-        """The span of sites onto which the gate acts. """
-        return self._span
-
-    @property
     def sites(self) -> List[int]:
         """The sites onto which the gate acts. """
         return self._sites
-
-    @property
-    def tensors(self) -> List[ndarray]:
-        """The tensors of the MPO gate. """
-        return self._tensors
 
 
 class SiteGate(Gate):
