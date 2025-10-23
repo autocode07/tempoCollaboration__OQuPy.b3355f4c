@@ -74,10 +74,6 @@ class Gate:
             assert tensor_l.shape[-1] == tensor_r.shape[0]
         self._tensors = tmp_tensors
 
-    def __len__(self):
-        """Number of sites onto which the gate acts. """
-        return self._length
-
     @property
     def span(self) -> int:
         """The span of sites onto which the gate acts. """
