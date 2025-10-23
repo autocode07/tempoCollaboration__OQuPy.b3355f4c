@@ -79,4 +79,5 @@ class BaseAPIClass:
 
     @description.deleter
     def description(self):
+        """TODO: Implement this function"""
         self.description = None

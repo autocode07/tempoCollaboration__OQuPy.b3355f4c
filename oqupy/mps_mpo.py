@@ -285,7 +285,7 @@ class TebdPropagator:
         self._gate_layers = gate_layers
 
     @property
-    def gate_layers(self) -> List[GateLayer]:
+    def gate_layers(self) ->List[GateLayer]:
         """
         The gate layers that make up a full time step propagation in a TEBD
         tensor network.
